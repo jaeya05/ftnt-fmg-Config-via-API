@@ -1,0 +1,11 @@
+2026-03-31 10:28:34 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102834.log
+2026-03-31 10:28:34 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102834.log
+2026-03-31 10:28:34 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102834.log
+2026-03-31 10:28:34 | INFO     | main.main:170 | ============================================================
+2026-03-31 10:28:34 | INFO     | main.main:171 |   FortiManager Address Object Automation
+2026-03-31 10:28:34 | INFO     | main.main:172 | ============================================================
+2026-03-31 10:28:34 | INFO     | main.main:185 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 10:28:34 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102834.log
+2026-03-31 10:28:34 | INFO     | main.main:213 | Connecting to FortiManager...
+2026-03-31 10:28:34 | INFO     | fmg_api.login:241 | Authenticating to FortiManager at 10.47.37.224...
+2026-03-31 10:28:37 | ERROR    | main.main:247 | FortiManager API error: [FMG API Error -22] Login failed: Login fail (endpoint: /sys/login/user)

@@ -1,0 +1,73 @@
+2026-03-31 10:37:31 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103731.log
+2026-03-31 10:37:31 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103731.log
+2026-03-31 10:37:31 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103731.log
+2026-03-31 10:37:31 | INFO     | main.main:177 | ============================================================
+2026-03-31 10:37:31 | INFO     | main.main:178 |   FortiManager Address Object Automation
+2026-03-31 10:37:31 | INFO     | main.main:179 | ============================================================
+2026-03-31 10:37:31 | INFO     | main.main:192 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 10:37:31 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103731.log
+2026-03-31 10:37:31 | INFO     | main.main:221 | Connecting to FortiManager...
+2026-03-31 10:37:31 | INFO     | fmg_api.login:251 | Authenticating to FortiManager at 10.47.37.224...
+2026-03-31 10:37:31 | INFO     | fmg_api.login:255 | ✓ Authenticated via API key to ADOM 'root'
+2026-03-31 10:37:31 | INFO     | object_manager.process_excel:155 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 10:37:31 | INFO     | excel_parser.parse:204 | Loaded 8 rows from 'sample_addresses.xlsx'
+2026-03-31 10:37:31 | INFO     | excel_parser.parse:253 | Parse complete: 8 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 8)
+2026-03-31 10:37:31 | INFO     | object_manager.load_existing_objects:92 | Loading existing objects from FortiManager...
+2026-03-31 10:37:33 | INFO     | fmg_api._send_request:195 | ✓ Get address objects — status: OK
+2026-03-31 10:37:33 | INFO     | object_manager.load_existing_objects:111 | Cached 18 existing address objects, 6 unique subnets
+2026-03-31 10:37:33 | INFO     | fmg_api._send_request:195 | ✓ Get address groups — status: OK
+2026-03-31 10:37:33 | INFO     | object_manager.load_existing_objects:126 | Cached 4 existing address groups
+2026-03-31 10:37:33 | INFO     | object_manager.process_excel:176 | Processing: Server_Web_01 (ipmask: 10.10.1.10/32)
+2026-03-31 10:37:33 | INFO     | fmg_api._send_request:195 | ✓ Create address 'Server_Web_01' — status: OK
+2026-03-31 10:37:33 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: Server_Web_01
+2026-03-31 10:37:33 | INFO     | object_manager.process_excel:176 | Processing: Server_Web_02 (ipmask: 10.10.1.11/32)
+2026-03-31 10:37:33 | INFO     | fmg_api._send_request:195 | ✓ Create address 'Server_Web_02' — status: OK
+2026-03-31 10:37:33 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: Server_Web_02
+2026-03-31 10:37:33 | INFO     | object_manager.process_excel:176 | Processing: Net_DB_Tier (ipmask: 10.10.2.0/24)
+2026-03-31 10:37:34 | INFO     | fmg_api._send_request:195 | ✓ Create address 'Net_DB_Tier' — status: OK
+2026-03-31 10:37:34 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: Net_DB_Tier
+2026-03-31 10:37:34 | INFO     | object_manager.process_excel:176 | Processing: Server_DB_01 (ipmask: 10.10.2.10 255.255.255.255)
+2026-03-31 10:37:34 | INFO     | fmg_api._send_request:195 | ✓ Create address 'Server_DB_01' — status: OK
+2026-03-31 10:37:34 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: Server_DB_01
+2026-03-31 10:37:34 | INFO     | object_manager.process_excel:176 | Processing: CDN_Cloudflare (fqdn: cdn.cloudflare.com)
+2026-03-31 10:37:34 | INFO     | fmg_api._send_request:195 | ✓ Create address 'CDN_Cloudflare' — status: OK
+2026-03-31 10:37:34 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: CDN_Cloudflare
+2026-03-31 10:37:34 | INFO     | object_manager.process_excel:176 | Processing: API_Gateway (fqdn: api.example.com)
+2026-03-31 10:37:34 | INFO     | fmg_api._send_request:195 | ✓ Create address 'API_Gateway' — status: OK
+2026-03-31 10:37:34 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: API_Gateway
+2026-03-31 10:37:34 | INFO     | object_manager.process_excel:176 | Processing: Net_Management (ipmask: 172.16.0.0/16)
+2026-03-31 10:37:35 | INFO     | fmg_api._send_request:195 | ✓ Create address 'Net_Management' — status: OK
+2026-03-31 10:37:35 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: Net_Management
+2026-03-31 10:37:35 | INFO     | object_manager.process_excel:176 | Processing: All_Microsoft (fqdn: *.microsoft.com)
+2026-03-31 10:37:35 | INFO     | fmg_api._send_request:195 | ✓ Create address 'All_Microsoft' — status: OK
+2026-03-31 10:37:35 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: All_Microsoft
+2026-03-31 10:37:35 | INFO     | object_manager._process_groups:262 | Processing 4 group assignment(s)...
+2026-03-31 10:37:35 | INFO     | object_manager._process_groups:265 | Group 'GRP_Web_Servers': assigning 2 member(s)
+2026-03-31 10:37:35 | INFO     | object_manager._create_new_group:346 | Creating new group 'GRP_Web_Servers' with 2 member(s)
+2026-03-31 10:37:35 | INFO     | fmg_api._send_request:195 | ✓ Create group 'GRP_Web_Servers' — status: OK
+2026-03-31 10:37:35 | INFO     | object_manager._create_new_group:364 | ✅ Created group: GRP_Web_Servers
+2026-03-31 10:37:35 | INFO     | object_manager._process_groups:265 | Group 'GRP_DB_Servers': assigning 2 member(s)
+2026-03-31 10:37:35 | INFO     | object_manager._create_new_group:346 | Creating new group 'GRP_DB_Servers' with 2 member(s)
+2026-03-31 10:37:35 | INFO     | fmg_api._send_request:195 | ✓ Create group 'GRP_DB_Servers' — status: OK
+2026-03-31 10:37:35 | INFO     | object_manager._create_new_group:364 | ✅ Created group: GRP_DB_Servers
+2026-03-31 10:37:35 | INFO     | object_manager._process_groups:265 | Group 'GRP_External_CDN': assigning 1 member(s)
+2026-03-31 10:37:35 | INFO     | object_manager._create_new_group:346 | Creating new group 'GRP_External_CDN' with 1 member(s)
+2026-03-31 10:37:36 | INFO     | fmg_api._send_request:195 | ✓ Create group 'GRP_External_CDN' — status: OK
+2026-03-31 10:37:36 | INFO     | object_manager._create_new_group:364 | ✅ Created group: GRP_External_CDN
+2026-03-31 10:37:36 | INFO     | object_manager._process_groups:265 | Group 'GRP_Cloud_Services': assigning 1 member(s)
+2026-03-31 10:37:36 | INFO     | object_manager._create_new_group:346 | Creating new group 'GRP_Cloud_Services' with 1 member(s)
+2026-03-31 10:37:36 | INFO     | fmg_api._send_request:195 | ✓ Create group 'GRP_Cloud_Services' — status: OK
+2026-03-31 10:37:36 | INFO     | object_manager._create_new_group:364 | ✅ Created group: GRP_Cloud_Services
+2026-03-31 10:37:36 | INFO     | object_manager.process_excel:214 | ════════════════════════════════════════════════════════════
+  PROCESSING SUMMARY
+════════════════════════════════════════════════════════════
+  Objects created:           8
+  Objects skipped (existing): 0
+  Objects skipped (dupe):     0
+  Objects failed:            0
+  Groups created:            4
+  Groups updated:            0
+  Groups failed:             0
+  Install triggered:         False
+════════════════════════════════════════════════════════════
+2026-03-31 10:37:36 | INFO     | main.main:244 | Completed in 4.9s

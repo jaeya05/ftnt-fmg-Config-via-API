@@ -1,0 +1,21 @@
+# FortiManager Address Object Automation — Configuration
+# ─────────────────────────────────────────────────────────
+# All values below can be overridden by environment variables:
+#   FMG_HOST, FMG_USERNAME, FMG_PASSWORD, FMG_ADOM, FMG_PORT
+
+fortimanager:
+  host: "10.47.37.224"                          # FortiManager IP or hostname
+  port: 443                                      # HTTPS port
+  username: "abrpavi"                            # API user (or use FMG_USERNAME env var)
+  password: ""                                   # API password (leave empty if using api_key)
+  api_key: "6pxesem67poomrhp933xfyfxzfzsw6up"   # API key (used directly as session token)
+  adom: "root"                                   # Administrative Domain
+  verify_ssl: false                              # Set to true in production environments
+  timeout: 30                                    # Request timeout in seconds
+  max_retries: 3                                 # Retry count for transient failures
+
+# Policy install settings (used with --install flag)
+install:
+  package: "default" # Policy package name
+  device: "" # Target device (empty = all devices)
+  vdom: "root" # VDOM name

@@ -1,0 +1,62 @@
+2026-03-31 12:12:30 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121230.log
+2026-03-31 12:12:30 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121230.log
+2026-03-31 12:12:30 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121230.log
+2026-03-31 12:12:30 | INFO     | main.main:177 | ============================================================
+2026-03-31 12:12:30 | INFO     | main.main:178 |   FortiManager Address Object Automation
+2026-03-31 12:12:30 | INFO     | main.main:179 | ============================================================
+2026-03-31 12:12:30 | INFO     | main.main:182 | 🔍 DRY RUN MODE — no changes will be made to FortiManager
+2026-03-31 12:12:30 | INFO     | main.main:192 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 12:12:30 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121230.log
+2026-03-31 12:12:30 | INFO     | main.main:224 | [DRY RUN] Skipping FortiManager authentication
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:159 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 12:12:30 | INFO     | excel_parser.parse:208 | Loaded 10 rows from 'sample_addresses.xlsx'
+2026-03-31 12:12:30 | INFO     | excel_parser.parse:257 | Parse complete: 10 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 10)
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:174 | [DRY RUN] Skipping existing object load from FortiManager
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Server_Web_01 (action: create, type: ipmask, subnet: 10.10.1.10/32)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: Server_Web_01 → {'name': 'Server_Web_01', 'type': 'ipmask', 'subnet': '10.10.1.10 255.255.255.255', 'comment': 'Primary web server'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Server_Web_02 (action: create, type: ipmask, subnet: 10.10.1.11/32)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: Server_Web_02 → {'name': 'Server_Web_02', 'type': 'ipmask', 'subnet': '10.10.1.11 255.255.255.255', 'comment': 'Secondary web server'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Net_DB_Tier (action: create, type: ipmask, subnet: 10.10.2.0/24)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: Net_DB_Tier → {'name': 'Net_DB_Tier', 'type': 'ipmask', 'subnet': '10.10.2.0 255.255.255.0', 'comment': 'Database tier subnet'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Server_DB_01 (action: create, type: ipmask, subnet: 10.10.2.10 255.255.255.255)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: Server_DB_01 → {'name': 'Server_DB_01', 'type': 'ipmask', 'subnet': '10.10.2.10 255.255.255.255', 'comment': 'Primary database server'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: CDN_Cloudflare (action: create, type: fqdn, subnet: cdn.cloudflare.com)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: CDN_Cloudflare → {'name': 'CDN_Cloudflare', 'type': 'fqdn', 'fqdn': 'cdn.cloudflare.com', 'comment': 'Cloudflare CDN endpoint'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: API_Gateway (action: create, type: fqdn, subnet: api.example.com)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: API_Gateway → {'name': 'API_Gateway', 'type': 'fqdn', 'fqdn': 'api.example.com', 'comment': 'External API gateway'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Net_Management (action: create, type: ipmask, subnet: 172.16.0.0/16)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: Net_Management → {'name': 'Net_Management', 'type': 'ipmask', 'subnet': '172.16.0.0 255.255.0.0', 'comment': 'Management network'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: All_Microsoft (action: create, type: fqdn, subnet: *.microsoft.com)
+2026-03-31 12:12:30 | INFO     | object_manager._create_address_object:254 | [DRY RUN] Would create: All_Microsoft → {'name': 'All_Microsoft', 'type': 'fqdn', 'fqdn': '*.microsoft.com', 'comment': 'All Microsoft domains'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Server_Web_01 (action: update, type: ipmask, subnet: 10.10.1.15/32)
+2026-03-31 12:12:30 | INFO     | object_manager._update_address_object:286 | [DRY RUN] Would update: Server_Web_01 → {'name': 'Server_Web_01', 'type': 'ipmask', 'subnet': '10.10.1.15 255.255.255.255', 'comment': 'Primary web server - IP Updated'}
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:180 | Processing: Server_Web_Old (action: delete, type: ipmask, subnet: 127.0.0.1/32)
+2026-03-31 12:12:30 | INFO     | object_manager._delete_address_object:314 | [DRY RUN] Would delete: Server_Web_Old
+2026-03-31 12:12:30 | INFO     | object_manager._process_groups:341 | Processing 4 group assignment(s)...
+2026-03-31 12:12:30 | INFO     | object_manager._process_groups:344 | Group 'GRP_Web_Servers': assigning 3 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:425 | Creating new group 'GRP_Web_Servers' with 2 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:430 | [DRY RUN] Would create group 'GRP_Web_Servers' with: ['Server_Web_01', 'Server_Web_02']
+2026-03-31 12:12:30 | INFO     | object_manager._process_groups:344 | Group 'GRP_DB_Servers': assigning 2 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:425 | Creating new group 'GRP_DB_Servers' with 2 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:430 | [DRY RUN] Would create group 'GRP_DB_Servers' with: ['Net_DB_Tier', 'Server_DB_01']
+2026-03-31 12:12:30 | INFO     | object_manager._process_groups:344 | Group 'GRP_External_CDN': assigning 1 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:425 | Creating new group 'GRP_External_CDN' with 1 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:430 | [DRY RUN] Would create group 'GRP_External_CDN' with: ['CDN_Cloudflare']
+2026-03-31 12:12:30 | INFO     | object_manager._process_groups:344 | Group 'GRP_Cloud_Services': assigning 1 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:425 | Creating new group 'GRP_Cloud_Services' with 1 member(s)
+2026-03-31 12:12:30 | INFO     | object_manager._create_new_group:430 | [DRY RUN] Would create group 'GRP_Cloud_Services' with: ['All_Microsoft']
+2026-03-31 12:12:30 | INFO     | object_manager.process_excel:238 | ════════════════════════════════════════════════════════════
+  PROCESSING SUMMARY
+════════════════════════════════════════════════════════════
+  Objects created:           8
+  Objects updated:           1
+  Objects deleted:           1
+  Objects skipped (existing): 0
+  Objects skipped (dupe):     0
+  Objects failed:            0
+  Groups created:            4
+  Groups updated:            0
+  Groups failed:             0
+  Install triggered:         False
+════════════════════════════════════════════════════════════
+2026-03-31 12:12:30 | INFO     | main.main:244 | Completed in 0.1s

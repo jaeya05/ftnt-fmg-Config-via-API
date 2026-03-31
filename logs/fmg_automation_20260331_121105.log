@@ -1,0 +1,24 @@
+2026-03-31 12:11:05 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121105.log
+2026-03-31 12:11:05 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121105.log
+2026-03-31 12:11:05 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121105.log
+2026-03-31 12:11:05 | INFO     | main.main:177 | ============================================================
+2026-03-31 12:11:05 | INFO     | main.main:178 |   FortiManager Address Object Automation
+2026-03-31 12:11:05 | INFO     | main.main:179 | ============================================================
+2026-03-31 12:11:05 | INFO     | main.main:182 | 🔍 DRY RUN MODE — no changes will be made to FortiManager
+2026-03-31 12:11:05 | INFO     | main.main:192 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 12:11:05 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_121105.log
+2026-03-31 12:11:05 | INFO     | main.main:224 | [DRY RUN] Skipping FortiManager authentication
+2026-03-31 12:11:05 | INFO     | object_manager.process_excel:159 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 12:11:06 | INFO     | excel_parser.parse:208 | Loaded 10 rows from 'sample_addresses.xlsx'
+2026-03-31 12:11:06 | CRITICAL | main.main:261 | Unexpected error: name 'name_lower' is not defined
+Traceback (most recent call last):
+  File "/home/abr/vibecoding/objectentry/main.py", line 228, in main
+    stats = manager.process_excel(str(excel_path))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abr/vibecoding/objectentry/object_manager.py", line 161, in process_excel
+    parse_result = parser.parse()
+                   ^^^^^^^^^^^^^^
+  File "/home/abr/vibecoding/objectentry/excel_parser.py", line 225, in parse
+    if name_lower in seen_names:
+       ^^^^^^^^^^
+NameError: name 'name_lower' is not defined

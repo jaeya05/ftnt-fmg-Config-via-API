@@ -1,0 +1,8 @@
+2026-03-31 10:28:27 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102827.log
+2026-03-31 10:28:27 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102827.log
+2026-03-31 10:28:27 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_102827.log
+2026-03-31 10:28:27 | INFO     | main.main:170 | ============================================================
+2026-03-31 10:28:27 | INFO     | main.main:171 |   FortiManager Address Object Automation
+2026-03-31 10:28:27 | INFO     | main.main:172 | ============================================================
+2026-03-31 10:28:27 | INFO     | main.main:185 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 10:28:27 | ERROR    | main.main:193 | Excel file not found: addresses.xlsx

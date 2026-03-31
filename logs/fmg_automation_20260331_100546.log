@@ -1,0 +1,15 @@
+2026-03-31 10:05:46 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100546.log
+2026-03-31 10:05:46 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100546.log
+2026-03-31 10:05:46 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100546.log
+2026-03-31 10:05:46 | INFO     | main.main:170 | ============================================================
+2026-03-31 10:05:46 | INFO     | main.main:171 |   FortiManager Address Object Automation
+2026-03-31 10:05:46 | INFO     | main.main:172 | ============================================================
+2026-03-31 10:05:46 | INFO     | main.main:175 | 🔍 DRY RUN MODE — no changes will be made to FortiManager
+2026-03-31 10:05:46 | INFO     | main.main:185 | Target: 192.168.1.100:443 | ADOM: root | SSL verify: False
+2026-03-31 10:05:46 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100546.log
+2026-03-31 10:05:46 | INFO     | main.main:216 | [DRY RUN] Skipping FortiManager authentication
+2026-03-31 10:05:46 | INFO     | object_manager.process_excel:155 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 10:05:46 | INFO     | excel_parser.parse:204 | Loaded 8 rows from 'sample_addresses.xlsx'
+2026-03-31 10:05:46 | INFO     | excel_parser.parse:253 | Parse complete: 8 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 8)
+2026-03-31 10:05:46 | INFO     | object_manager.load_existing_objects:92 | Loading existing objects from FortiManager...
+2026-03-31 10:06:11 | WARNING  | main.main:250 | Interrupted by user

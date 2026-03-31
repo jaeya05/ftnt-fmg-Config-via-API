@@ -1,0 +1,2 @@
+2026-03-31 10:05:25 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100525.log
+2026-03-31 10:05:25 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100525.log

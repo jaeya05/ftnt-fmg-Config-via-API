@@ -1,0 +1,64 @@
+2026-03-31 10:40:53 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_104053.log
+2026-03-31 10:40:53 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_104053.log
+2026-03-31 10:40:53 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_104053.log
+2026-03-31 10:40:53 | INFO     | main.main:177 | ============================================================
+2026-03-31 10:40:53 | INFO     | main.main:178 |   FortiManager Address Object Automation
+2026-03-31 10:40:53 | INFO     | main.main:179 | ============================================================
+2026-03-31 10:40:53 | INFO     | main.main:192 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 10:40:53 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_104053.log
+2026-03-31 10:40:53 | INFO     | main.main:221 | Connecting to FortiManager...
+2026-03-31 10:40:53 | INFO     | fmg_api.login:251 | Authenticating to FortiManager at 10.47.37.224...
+2026-03-31 10:40:53 | INFO     | fmg_api.login:255 | ✓ Authenticated via API key to ADOM 'root'
+2026-03-31 10:40:53 | INFO     | object_manager.process_excel:155 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 10:40:54 | INFO     | excel_parser.parse:204 | Loaded 9 rows from 'sample_addresses.xlsx'
+2026-03-31 10:40:54 | INFO     | excel_parser.parse:253 | Parse complete: 9 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 9)
+2026-03-31 10:40:54 | INFO     | object_manager.load_existing_objects:92 | Loading existing objects from FortiManager...
+2026-03-31 10:40:54 | INFO     | fmg_api._send_request:195 | ✓ Get address objects — status: OK
+2026-03-31 10:40:54 | INFO     | object_manager.load_existing_objects:111 | Cached 26 existing address objects, 11 unique subnets
+2026-03-31 10:40:54 | INFO     | fmg_api._send_request:195 | ✓ Get address groups — status: OK
+2026-03-31 10:40:54 | INFO     | object_manager.load_existing_objects:126 | Cached 8 existing address groups
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: Server_Web_01 (ipmask: 10.10.1.10/32)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'Server_Web_01' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: Server_Web_02 (ipmask: 10.10.1.11/32)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'Server_Web_02' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: Net_DB_Tier (ipmask: 10.10.2.0/24)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'Net_DB_Tier' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: Server_DB_01 (ipmask: 10.10.2.10 255.255.255.255)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'Server_DB_01' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: CDN_Cloudflare (fqdn: cdn.cloudflare.com)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'CDN_Cloudflare' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: API_Gateway (fqdn: api.example.com)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'API_Gateway' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: Net_Management (ipmask: 172.16.0.0/16)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'Net_Management' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: All_Microsoft (fqdn: *.microsoft.com)
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:180 | ⏭  'All_Microsoft' already exists in FortiManager — skipping
+2026-03-31 10:40:54 | INFO     | object_manager.process_excel:176 | Processing: jaeya05 (fqdn: *.jaeya05.in)
+2026-03-31 10:40:55 | INFO     | fmg_api._send_request:195 | ✓ Create address 'jaeya05' — status: OK
+2026-03-31 10:40:55 | INFO     | object_manager._create_address_object:239 | ✅ Created address object: jaeya05
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:262 | Processing 5 group assignment(s)...
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:265 | Group 'GRP_Web_Servers': assigning 2 member(s)
+2026-03-31 10:40:55 | INFO     | object_manager._update_existing_group:304 | All members already exist in group 'GRP_Web_Servers' — no update needed
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:265 | Group 'GRP_DB_Servers': assigning 2 member(s)
+2026-03-31 10:40:55 | INFO     | object_manager._update_existing_group:304 | All members already exist in group 'GRP_DB_Servers' — no update needed
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:265 | Group 'GRP_External_CDN': assigning 1 member(s)
+2026-03-31 10:40:55 | INFO     | object_manager._update_existing_group:304 | All members already exist in group 'GRP_External_CDN' — no update needed
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:265 | Group 'GRP_Cloud_Services': assigning 1 member(s)
+2026-03-31 10:40:55 | INFO     | object_manager._update_existing_group:304 | All members already exist in group 'GRP_Cloud_Services' — no update needed
+2026-03-31 10:40:55 | INFO     | object_manager._process_groups:265 | Group 'ABR_normalSite': assigning 1 member(s)
+2026-03-31 10:40:55 | INFO     | object_manager._create_new_group:346 | Creating new group 'ABR_normalSite' with 1 member(s)
+2026-03-31 10:40:55 | INFO     | fmg_api._send_request:195 | ✓ Create group 'ABR_normalSite' — status: OK
+2026-03-31 10:40:55 | INFO     | object_manager._create_new_group:364 | ✅ Created group: ABR_normalSite
+2026-03-31 10:40:55 | INFO     | object_manager.process_excel:214 | ════════════════════════════════════════════════════════════
+  PROCESSING SUMMARY
+════════════════════════════════════════════════════════════
+  Objects created:           1
+  Objects skipped (existing): 8
+  Objects skipped (dupe):     0
+  Objects failed:            0
+  Groups created:            1
+  Groups updated:            0
+  Groups failed:             0
+  Install triggered:         False
+════════════════════════════════════════════════════════════
+2026-03-31 10:40:55 | INFO     | main.main:244 | Completed in 1.5s

@@ -1,0 +1,18 @@
+2026-03-31 10:35:45 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103545.log
+2026-03-31 10:35:45 | INFO     | object_manager.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103545.log
+2026-03-31 10:35:45 | INFO     | main.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103545.log
+2026-03-31 10:35:45 | INFO     | main.main:177 | ============================================================
+2026-03-31 10:35:45 | INFO     | main.main:178 |   FortiManager Address Object Automation
+2026-03-31 10:35:45 | INFO     | main.main:179 | ============================================================
+2026-03-31 10:35:45 | INFO     | main.main:192 | Target: 10.47.37.224:443 | ADOM: root | SSL verify: False
+2026-03-31 10:35:45 | INFO     | fmg_api.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_103545.log
+2026-03-31 10:35:45 | INFO     | main.main:221 | Connecting to FortiManager...
+2026-03-31 10:35:45 | INFO     | fmg_api.login:248 | Authenticating to FortiManager at 10.47.37.224...
+2026-03-31 10:35:45 | INFO     | fmg_api.login:253 | ✓ Authenticated via API key to ADOM 'root'
+2026-03-31 10:35:45 | INFO     | object_manager.process_excel:155 | Parsing Excel file: sample_addresses.xlsx
+2026-03-31 10:35:45 | INFO     | excel_parser.parse:204 | Loaded 8 rows from 'sample_addresses.xlsx'
+2026-03-31 10:35:45 | INFO     | excel_parser.parse:253 | Parse complete: 8 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 8)
+2026-03-31 10:35:45 | INFO     | object_manager.load_existing_objects:92 | Loading existing objects from FortiManager...
+2026-03-31 10:35:45 | ERROR    | object_manager.load_existing_objects:117 | Failed to load existing objects: [FMG API Error -11] Get address objects failed: No permission for the resource (endpoint: /pm/config/adom/root/obj/firewall/address)
+2026-03-31 10:35:45 | ERROR    | main.main:255 | FortiManager API error: [FMG API Error -11] Get address objects failed: No permission for the resource (endpoint: /pm/config/adom/root/obj/firewall/address)
+2026-03-31 10:35:45 | INFO     | fmg_api.logout:313 | ✓ Session terminated successfully

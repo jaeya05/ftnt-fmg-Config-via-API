@@ -1,0 +1,3 @@
+2026-03-31 10:04:57 | INFO     | excel_parser.setup_logger:125 | Logging initialized → /home/abr/vibecoding/objectentry/logs/fmg_automation_20260331_100457.log
+2026-03-31 10:04:58 | INFO     | excel_parser.parse:204 | Loaded 8 rows from 'sample_addresses.xlsx'
+2026-03-31 10:04:58 | INFO     | excel_parser.parse:253 | Parse complete: 8 valid, 0 duplicates, 0 skipped, 0 errors (total rows: 8)
